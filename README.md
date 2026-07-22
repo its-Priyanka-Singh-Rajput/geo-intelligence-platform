@@ -189,7 +189,25 @@ dataset downloaded reliably without auth).
   input (stacked before+after RGB), trained 20 epochs, batch size 16,
   Adam (lr 1e-3), BCE + Dice loss.
 
-<!-- RESULTS_PLACEHOLDER -->
+**Held-out test set results** (155 pairs, never seen during training or
+model selection):
+
+| Metric | Value |
+|---|---|
+| IoU (change class) | **0.680** |
+| Pixel accuracy | **97.7%** |
+| Training time | 1232s (~20.5 min) on a CPU, 20 epochs |
+
+Validation IoU across training (val split, 153 pairs) climbed unevenly
+from 0.042 (epoch 1) to a peak of 0.741 (epoch 9), settling around
+0.65–0.71 by epoch 20 — visible batch-to-batch noise is expected with a
+~1.9M-parameter model and only 716 training pairs. The six dashboard
+regions span the resulting range of real per-patch difficulty, from
+IoU 0.95 (large, unambiguous new-construction footprint) down to IoU 0.40
+(a two-pixel-wide sliver of change the model partially misses) — picked
+deliberately from patches that contain *some* ground-truth change, since
+roughly 56% of test patches have none at all and would trivially score a
+perfect IoU of 1.0 without saying anything about the model.
 
 Numbers come straight from `models/metrics.json`, written by
 `src/geoint/train.py` at the end of the training run above — nothing here
