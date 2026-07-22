@@ -1,0 +1,68 @@
+[
+  {
+    "id": "region-01",
+    "name": "Austin Metro - Tract A",
+    "lat": 30.2672,
+    "lon": -97.7431,
+    "dataset_row_index": 270,
+    "change_pixel_fraction_gt": 0.70623779296875,
+    "change_pixel_fraction_pred": 0.72943115234375,
+    "iou": 0.9505763330292727,
+    "pixel_accuracy": 0.963623046875
+  },
+  {
+    "id": "region-02",
+    "name": "Houston Suburb - Tract B",
+    "lat": 29.7604,
+    "lon": -95.3698,
+    "dataset_row_index": 99,
+    "change_pixel_fraction_gt": 0.18194580078125,
+    "change_pixel_fraction_pred": 0.19317626953125,
+    "iou": 0.7892285298398836,
+    "pixel_accuracy": 0.955810546875
+  },
+  {
+    "id": "region-03",
+    "name": "Dallas-Fort Worth - Tract C",
+    "lat": 32.7767,
+    "lon": -96.797,
+    "dataset_row_index": 339,
+    "change_pixel_fraction_gt": 0.09234619140625,
+    "change_pixel_fraction_pred": 0.08843994140625,
+    "iou": 0.7161066048667439,
+    "pixel_accuracy": 0.9700927734375
+  },
+  {
+    "id": "region-04",
+    "name": "San Antonio Fringe - Tract D",
+    "lat": 29.4241,
+    "lon": -98.4936,
+    "dataset_row_index": 763,
+    "change_pixel_fraction_gt": 0.05548095703125,
+    "change_pixel_fraction_pred": 0.05242919921875,
+    "iou": 0.768,
+    "pixel_accuracy": 0.98583984375
+  },
+  {
+    "id": "region-05",
+    "name": "El Paso Corridor - Tract E",
+    "lat": 31.7619,
+    "lon": -106.485,
+    "dataset_row_index": 957,
+    "change_pixel_fraction_gt": 0.02166748046875,
+    "change_pixel_fraction_pred": 0.0118408203125,
+    "iou": 0.4523809523809524,
+    "pixel_accuracy": 0.98736572265625
+  },
+  {
+    "id": "region-06",
+    "name": "Lubbock Expansion - Tract F",
+    "lat": 33.5779,
+    "lon": -101.8552,
+    "dataset_row_index": 805,
+    "change_pixel_fraction_gt": 0.001220703125,
+    "change_pixel_fraction_pred": 0.00048828125,
+    "iou": 0.4,
+    "pixel_accuracy": 0.999267578125
+  }
+]
